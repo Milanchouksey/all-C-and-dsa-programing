@@ -1,0 +1,1 @@
+//usng vector the problem is solve first learn about the vector then solve the problem 
